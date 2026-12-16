@@ -1,0 +1,11 @@
+PREFIX brick: <https://brickschema.org/schema/Brick#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT ?label ?class
+WHERE {
+    ?equip a ?class ;
+        rdfs:label ?label .
+    FILTER NOT EXISTS { ?equip brick:isPointOf ?owner }
+    FILTER(STRSTARTS(STR(?class), STR(brick:)))
+}
+ORDER BY ?class ?label

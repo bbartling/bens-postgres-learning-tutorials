@@ -1,0 +1,33 @@
+# SHACL checks for the synthetic campus.
+# These shapes are a teaching check, not a Brick or 223P certification.
+
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix brick: <https://brickschema.org/schema/Brick#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix ex: <https://example.org/training-campus#> .
+
+ex:AhuHasSupplySensor a sh:NodeShape ;
+    rdfs:label "AHU has one supply air temperature sensor" ;
+    sh:targetClass brick:AHU ;
+    sh:property [
+        sh:path brick:hasPoint ;
+        sh:name "supply_air_temperature" ;
+        sh:qualifiedValueShape [
+            sh:class brick:Supply_Air_Temperature_Sensor
+        ] ;
+        sh:qualifiedMinCount 1 ;
+        sh:message "Each AHU needs at least one supply air temperature sensor." ;
+    ] .
+
+ex:VavHasZoneSensor a sh:NodeShape ;
+    rdfs:label "VAV has a zone air temperature sensor" ;
+    sh:targetClass brick:Variable_Air_Volume_Box ;
+    sh:property [
+        sh:path brick:hasPoint ;
+        sh:name "zone_air_temperature" ;
+        sh:qualifiedValueShape [
+            sh:class brick:Zone_Air_Temperature_Sensor
+        ] ;
+        sh:qualifiedMinCount 1 ;
+        sh:message "Each VAV needs at least one zone air temperature sensor." ;
+    ] .

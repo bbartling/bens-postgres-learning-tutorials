@@ -1,0 +1,62 @@
+point_id,equipment_id,name,kind,unit,brick_class,description
+AHU-1.SAT,AHU-1,Supply air temperature,supply_air_temp,°F,Supply_Air_Temperature_Sensor,Supply air temperature on AHU-1
+AHU-1.RAT,AHU-1,Return air temperature,return_air_temp,°F,Return_Air_Temperature_Sensor,Return air temperature on AHU-1
+AHU-1.MAT,AHU-1,Mixed air temperature,mixed_air_temp,°F,Mixed_Air_Temperature_Sensor,Mixed air temperature on AHU-1
+AHU-1.SATSP,AHU-1,Supply air temperature setpoint,supply_air_temp_sp,°F,Supply_Air_Temperature_Setpoint,Supply air temperature setpoint on AHU-1
+AHU-1.CLG,AHU-1,Cooling valve command,cooling_valve_cmd,%,Cooling_Command,Cooling valve command on AHU-1
+AHU-1.HTG,AHU-1,Heating valve command,heating_valve_cmd,%,Heating_Command,Heating valve command on AHU-1
+AHU-1.OAD,AHU-1,Outdoor air damper command,oa_damper_cmd,%,Damper_Position_Command,Outdoor air damper command on AHU-1
+AHU-1.FAN,AHU-1,Supply fan status,fan_status,0/1,Fan_On_Off_Status,Supply fan status on AHU-1
+AHU-2.SAT,AHU-2,Supply air temperature,supply_air_temp,°F,Supply_Air_Temperature_Sensor,Supply air temperature on AHU-2
+AHU-2.RAT,AHU-2,Return air temperature,return_air_temp,°F,Return_Air_Temperature_Sensor,Return air temperature on AHU-2
+AHU-2.MAT,AHU-2,Mixed air temperature,mixed_air_temp,°F,Mixed_Air_Temperature_Sensor,Mixed air temperature on AHU-2
+AHU-2.SATSP,AHU-2,Supply air temperature setpoint,supply_air_temp_sp,°F,Supply_Air_Temperature_Setpoint,Supply air temperature setpoint on AHU-2
+AHU-2.CLG,AHU-2,Cooling valve command,cooling_valve_cmd,%,Cooling_Command,Cooling valve command on AHU-2
+AHU-2.HTG,AHU-2,Heating valve command,heating_valve_cmd,%,Heating_Command,Heating valve command on AHU-2
+AHU-2.OAD,AHU-2,Outdoor air damper command,oa_damper_cmd,%,Damper_Position_Command,Outdoor air damper command on AHU-2
+AHU-2.FAN,AHU-2,Supply fan status,fan_status,0/1,Fan_On_Off_Status,Supply fan status on AHU-2
+AHU-3.SAT,AHU-3,Supply air temperature,supply_air_temp,°F,Supply_Air_Temperature_Sensor,Supply air temperature on AHU-3
+AHU-3.RAT,AHU-3,Return air temperature,return_air_temp,°F,Return_Air_Temperature_Sensor,Return air temperature on AHU-3
+AHU-3.MAT,AHU-3,Mixed air temperature,mixed_air_temp,°F,Mixed_Air_Temperature_Sensor,Mixed air temperature on AHU-3
+AHU-3.SATSP,AHU-3,Supply air temperature setpoint,supply_air_temp_sp,°F,Supply_Air_Temperature_Setpoint,Supply air temperature setpoint on AHU-3
+AHU-3.CLG,AHU-3,Cooling valve command,cooling_valve_cmd,%,Cooling_Command,Cooling valve command on AHU-3
+AHU-3.HTG,AHU-3,Heating valve command,heating_valve_cmd,%,Heating_Command,Heating valve command on AHU-3
+AHU-3.OAD,AHU-3,Outdoor air damper command,oa_damper_cmd,%,Damper_Position_Command,Outdoor air damper command on AHU-3
+AHU-3.FAN,AHU-3,Supply fan status,fan_status,0/1,Fan_On_Off_Status,Supply fan status on AHU-3
+CH-1.CHWS,CH-1,Chilled water supply temperature,chw_supply_temp,°F,Chilled_Water_Supply_Temperature_Sensor,Chilled water supply temperature on CH-1
+CH-1.CHWR,CH-1,Chilled water return temperature,chw_return_temp,°F,Chilled_Water_Return_Temperature_Sensor,Chilled water return temperature on CH-1
+CH-1.STATUS,CH-1,Chiller run status,run_status,0/1,Run_Status,Chiller run status on CH-1
+BLR-1.HWS,BLR-1,Hot water supply temperature,hw_supply_temp,°F,Hot_Water_Supply_Temperature_Sensor,Hot water supply temperature on BLR-1
+BLR-1.HWR,BLR-1,Hot water return temperature,hw_return_temp,°F,Hot_Water_Return_Temperature_Sensor,Hot water return temperature on BLR-1
+BLR-1.STATUS,BLR-1,Boiler run status,run_status,0/1,Run_Status,Boiler run status on BLR-1
+SITE.OAT,SITE,Outdoor air temperature,outside_air_temp,°F,Outside_Air_Temperature_Sensor,Outdoor air temperature on SITE
+VAV-A1.ZT,VAV-A1,Zone air temperature,zone_air_temp,°F,Zone_Air_Temperature_Sensor,Zone air temperature on VAV-A1
+VAV-A1.DAT,VAV-A1,Discharge air temperature,discharge_air_temp,°F,Discharge_Air_Temperature_Sensor,Discharge air temperature on VAV-A1
+VAV-A1.DMP,VAV-A1,VAV damper command,vav_damper_cmd,%,Damper_Position_Command,VAV damper command on VAV-A1
+VAV-A2.ZT,VAV-A2,Zone air temperature,zone_air_temp,°F,Zone_Air_Temperature_Sensor,Zone air temperature on VAV-A2
+VAV-A2.DAT,VAV-A2,Discharge air temperature,discharge_air_temp,°F,Discharge_Air_Temperature_Sensor,Discharge air temperature on VAV-A2
+VAV-A2.DMP,VAV-A2,VAV damper command,vav_damper_cmd,%,Damper_Position_Command,VAV damper command on VAV-A2
+VAV-A3.ZT,VAV-A3,Zone air temperature,zone_air_temp,°F,Zone_Air_Temperature_Sensor,Zone air temperature on VAV-A3
+VAV-A3.DAT,VAV-A3,Discharge air temperature,discharge_air_temp,°F,Discharge_Air_Temperature_Sensor,Discharge air temperature on VAV-A3
+VAV-A3.DMP,VAV-A3,VAV damper command,vav_damper_cmd,%,Damper_Position_Command,VAV damper command on VAV-A3
+VAV-A4.ZT,VAV-A4,Zone air temperature,zone_air_temp,°F,Zone_Air_Temperature_Sensor,Zone air temperature on VAV-A4
+VAV-A4.DAT,VAV-A4,Discharge air temperature,discharge_air_temp,°F,Discharge_Air_Temperature_Sensor,Discharge air temperature on VAV-A4
+VAV-A4.DMP,VAV-A4,VAV damper command,vav_damper_cmd,%,Damper_Position_Command,VAV damper command on VAV-A4
+VAV-A5.ZT,VAV-A5,Zone air temperature,zone_air_temp,°F,Zone_Air_Temperature_Sensor,Zone air temperature on VAV-A5
+VAV-A5.DAT,VAV-A5,Discharge air temperature,discharge_air_temp,°F,Discharge_Air_Temperature_Sensor,Discharge air temperature on VAV-A5
+VAV-A5.DMP,VAV-A5,VAV damper command,vav_damper_cmd,%,Damper_Position_Command,VAV damper command on VAV-A5
+VAV-A6.ZT,VAV-A6,Zone air temperature,zone_air_temp,°F,Zone_Air_Temperature_Sensor,Zone air temperature on VAV-A6
+VAV-A6.DAT,VAV-A6,Discharge air temperature,discharge_air_temp,°F,Discharge_Air_Temperature_Sensor,Discharge air temperature on VAV-A6
+VAV-A6.DMP,VAV-A6,VAV damper command,vav_damper_cmd,%,Damper_Position_Command,VAV damper command on VAV-A6
+VAV-B1.ZT,VAV-B1,Zone air temperature,zone_air_temp,°F,Zone_Air_Temperature_Sensor,Zone air temperature on VAV-B1
+VAV-B1.DAT,VAV-B1,Discharge air temperature,discharge_air_temp,°F,Discharge_Air_Temperature_Sensor,Discharge air temperature on VAV-B1
+VAV-B1.DMP,VAV-B1,VAV damper command,vav_damper_cmd,%,Damper_Position_Command,VAV damper command on VAV-B1
+VAV-B2.ZT,VAV-B2,Zone air temperature,zone_air_temp,°F,Zone_Air_Temperature_Sensor,Zone air temperature on VAV-B2
+VAV-B2.DAT,VAV-B2,Discharge air temperature,discharge_air_temp,°F,Discharge_Air_Temperature_Sensor,Discharge air temperature on VAV-B2
+VAV-B2.DMP,VAV-B2,VAV damper command,vav_damper_cmd,%,Damper_Position_Command,VAV damper command on VAV-B2
+VAV-B3.ZT,VAV-B3,Zone air temperature,zone_air_temp,°F,Zone_Air_Temperature_Sensor,Zone air temperature on VAV-B3
+VAV-B3.DAT,VAV-B3,Discharge air temperature,discharge_air_temp,°F,Discharge_Air_Temperature_Sensor,Discharge air temperature on VAV-B3
+VAV-B3.DMP,VAV-B3,VAV damper command,vav_damper_cmd,%,Damper_Position_Command,VAV damper command on VAV-B3
+VAV-B4.ZT,VAV-B4,Zone air temperature,zone_air_temp,°F,Zone_Air_Temperature_Sensor,Zone air temperature on VAV-B4
+VAV-B4.DAT,VAV-B4,Discharge air temperature,discharge_air_temp,°F,Discharge_Air_Temperature_Sensor,Discharge air temperature on VAV-B4
+VAV-B4.DMP,VAV-B4,VAV damper command,vav_damper_cmd,%,Damper_Position_Command,VAV damper command on VAV-B4

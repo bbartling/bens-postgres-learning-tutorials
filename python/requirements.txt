@@ -1,0 +1,8 @@
+# Versions verified while writing this course (December 2026).
+# pyshifty's result-database API is experimental. Days 47-50 were run on 0.7.0.
+psycopg[binary]==3.3.10
+pandas==3.1.2
+SQLAlchemy==2.1.10
+rdflib==7.6.0
+pyshacl==0.40.2
+pyshifty==0.7.0

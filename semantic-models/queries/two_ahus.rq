@@ -1,0 +1,9 @@
+PREFIX brick: <https://brickschema.org/schema/Brick#>
+
+SELECT ?ahu ?sensor
+WHERE {
+    ?ahu a brick:AHU ;
+        brick:hasPoint ?sensor .
+    ?sensor a brick:Supply_Air_Temperature_Sensor .
+}
+ORDER BY ?ahu

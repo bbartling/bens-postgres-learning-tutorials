@@ -1,0 +1,20 @@
+# Same two air handlers, with the historian point name stored as a label.
+# Day 46 uses the label as the bridge into hvac.telemetry.point_id.
+
+@prefix brick: <https://brickschema.org/schema/Brick#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix ex: <https://example.org/training-campus#> .
+
+ex:AHU1 a brick:AHU ;
+    rdfs:label "AHU-1" ;
+    brick:hasPoint ex:SAT1 .
+
+ex:SAT1 a brick:Supply_Air_Temperature_Sensor ;
+    rdfs:label "AHU-1.SAT" .
+
+ex:AHU2 a brick:AHU ;
+    rdfs:label "AHU-2" ;
+    brick:hasPoint ex:SAT2 .
+
+ex:SAT2 a brick:Supply_Air_Temperature_Sensor ;
+    rdfs:label "AHU-2.SAT" .

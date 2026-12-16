@@ -1,0 +1,12 @@
+{
+  "source": "example-campus-teaching-api",
+  "note": "Synthetic payload shaped like a small history API response. Not from a real vendor or site.",
+  "samples": [
+    {"point_id": "AHU-1.SAT", "ts": "2024-01-28 22:00:00", "value": 69.40},
+    {"point_id": "AHU-1.SAT", "ts": "2024-01-28 22:15:00", "value": 69.10},
+    {"point_id": "AHU-2.SAT", "ts": "2024-01-28 22:00:00", "value": 68.80},
+    {"point_id": "AHU-2.FAN", "ts": "2024-01-28 22:00:00", "value": 0},
+    {"point_id": "VAV-A3.ZT", "ts": "2024-01-28 22:00:00", "value": 73.20},
+    {"point_id": "SITE.OAT", "ts": "2024-01-28 22:00:00", "value": 27.50}
+  ]
+}

@@ -1,0 +1,7 @@
+fault_id,rule_family,equipment_id,point_id,starts_at,ends_at,description
+GAP-AHU1-SAT,DATA_GAP,AHU-1,AHU-1.SAT,2024-01-11 09:00:00,2024-01-11 14:45:00,"Supply air temperature rows removed for six hours. The historian has a gap, not a zero."
+NULL-AHU2-MAT,NULL_VALUE,AHU-2,AHU-2.MAT,2024-01-12 10:00:00,2024-01-12 10:45:00,Four mixed-air samples stored with a blank value. The row exists; the value does not.
+STUCK-AHU3-OAD,STUCK_DAMPER,AHU-3,AHU-3.OAD,2024-01-16 00:00:00,2024-01-18 23:45:00,"Outdoor air damper held at exactly 15 percent, including overnight."
+SIMUL-AHU2,SIMULTANEOUS_HEAT_COOL,AHU-2,,2024-01-17 10:00:00,2024-01-17 13:45:00,Heating command forced to 45 percent and cooling command forced to 40 percent.
+SAT-AHU1,SAT_OUT_OF_RANGE,AHU-1,AHU-1.SAT,2024-01-18 08:00:00,2024-01-19 15:45:00,"Supply air held near 67.5 F while the setpoint stays 55 F and the cooling command goes to 100 percent. Hours are 08:00-15:45 on each of those two days, not overnight."
+FLAT-VAVA2,SENSOR_FLATLINE,VAV-A2,VAV-A2.ZT,2024-01-22 00:00:00,2024-01-23 23:45:00,Zone temperature stuck at exactly 72.00 F. The damper is still allowed to move.

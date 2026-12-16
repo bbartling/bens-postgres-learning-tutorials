@@ -1,0 +1,13 @@
+# An AHU with no supply air temperature sensor.
+# Day 45 validates this file and expects a SHACL failure.
+
+@prefix brick: <https://brickschema.org/schema/Brick#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix ex: <https://example.org/training-campus#> .
+
+ex:AHU9 a brick:AHU ;
+    rdfs:label "AHU-9" ;
+    brick:hasPoint ex:AHU9_RAT .
+
+ex:AHU9_RAT a brick:Return_Air_Temperature_Sensor ;
+    rdfs:label "AHU-9.RAT" .
