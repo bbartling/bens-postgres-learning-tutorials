@@ -1,0 +1,12 @@
+PREFIX brick: <https://brickschema.org/schema/Brick#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT ?ahu ?sensor
+WHERE {
+    ?ahu_iri a brick:AHU ;
+        rdfs:label ?ahu ;
+        brick:hasPoint ?sensor_iri .
+    ?sensor_iri a brick:Supply_Air_Temperature_Sensor ;
+        rdfs:label ?sensor .
+}
+ORDER BY ?ahu

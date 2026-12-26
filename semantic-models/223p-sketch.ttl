@@ -1,0 +1,27 @@
+# Teaching sketch of an ASHRAE 223P idea. This is NOT a validated 223P model.
+#
+# A real 223P model also describes connections, medium, quantity kind, and
+# external references. This file only shows the contrast with Brick:
+# Brick hangs sensors off equipment with brick:hasPoint. 223P hangs properties
+# off equipment with s223:hasProperty.
+#
+# Classes and the hasProperty relation below are in the public namespace
+# http://data.ashrae.org/standard223# and were checked against the public
+# 223 ontology (Equipment, Property, QuantifiableObservableProperty,
+# ActuatableProperty, hasProperty). See https://docs.open223.info/
+
+@prefix s223: <http://data.ashrae.org/standard223#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix ex: <https://example.org/training-campus#> .
+
+ex:AHU_1 a s223:Equipment ;
+    rdfs:label "AHU-1" ;
+    s223:hasProperty ex:AHU_1_supply_temp, ex:AHU_1_cooling_cmd .
+
+ex:AHU_1_supply_temp a s223:QuantifiableObservableProperty ;
+    rdfs:label "AHU-1.SAT" ;
+    rdfs:comment "Sketch of a supply air temperature property." .
+
+ex:AHU_1_cooling_cmd a s223:ActuatableProperty ;
+    rdfs:label "AHU-1.CLG" ;
+    rdfs:comment "Sketch of a cooling command property." .

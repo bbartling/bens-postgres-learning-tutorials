@@ -1,0 +1,15 @@
+# Tiny model for Day 46. Two air handlers, one supply sensor each.
+# The full campus model is ../building.ttl.
+
+@prefix brick: <https://brickschema.org/schema/Brick#> .
+@prefix ex: <https://example.org/training-campus#> .
+
+ex:AHU1 a brick:AHU ;
+    brick:hasPoint ex:SAT1 .
+
+ex:SAT1 a brick:Supply_Air_Temperature_Sensor .
+
+ex:AHU2 a brick:AHU ;
+    brick:hasPoint ex:SAT2 .
+
+ex:SAT2 a brick:Supply_Air_Temperature_Sensor .

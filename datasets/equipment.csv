@@ -1,0 +1,17 @@
+equipment_id,building_id,name,equipment_type,parent_equipment_id,serves
+AHU-1,BLDG-A,Air Handler 1,AHU,,Floors 1-2
+AHU-2,BLDG-A,Air Handler 2,AHU,,Floor 3
+AHU-3,BLDG-B,Air Handler 3,AHU,,Building B
+CH-1,,Chiller 1,CHILLER,,Campus chilled water
+BLR-1,,Boiler 1,BOILER,,Campus heating water
+SITE,,Campus weather,WEATHER,,Outdoor air
+VAV-A1,BLDG-A,VAV A1,VAV,AHU-1,Zone A1
+VAV-A2,BLDG-A,VAV A2,VAV,AHU-1,Zone A2
+VAV-A3,BLDG-A,VAV A3,VAV,AHU-1,Zone A3
+VAV-A4,BLDG-A,VAV A4,VAV,AHU-1,Zone A4
+VAV-A5,BLDG-A,VAV A5,VAV,AHU-2,Zone A5
+VAV-A6,BLDG-A,VAV A6,VAV,AHU-2,Zone A6
+VAV-B1,BLDG-B,VAV B1,VAV,AHU-3,Zone B1
+VAV-B2,BLDG-B,VAV B2,VAV,AHU-3,Zone B2
+VAV-B3,BLDG-B,VAV B3,VAV,AHU-3,Zone B3
+VAV-B4,BLDG-B,VAV B4,VAV,AHU-3,Zone B4

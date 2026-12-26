@@ -1,0 +1,34 @@
+# Three AHUs used to show a missing sensor and a double sensor.
+# AHU1 is fine. AHU2 has no supply sensor. AHU3 has two.
+# Not the campus model. The campus model is semantic-models/building.ttl.
+
+@prefix brick: <https://brickschema.org/schema/Brick#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix ex: <https://example.org/training-campus#> .
+
+ex:AHU1 a brick:AHU ;
+    rdfs:label "AHU-1" ;
+    brick:hasPoint ex:SAT1, ex:RAT1 .
+
+ex:SAT1 a brick:Supply_Air_Temperature_Sensor ;
+    rdfs:label "AHU-1.SAT" .
+
+ex:RAT1 a brick:Return_Air_Temperature_Sensor ;
+    rdfs:label "AHU-1.RAT" .
+
+ex:AHU2 a brick:AHU ;
+    rdfs:label "AHU-2" ;
+    brick:hasPoint ex:RAT2 .
+
+ex:RAT2 a brick:Return_Air_Temperature_Sensor ;
+    rdfs:label "AHU-2.RAT" .
+
+ex:AHU3 a brick:AHU ;
+    rdfs:label "AHU-3" ;
+    brick:hasPoint ex:SAT3a, ex:SAT3b .
+
+ex:SAT3a a brick:Supply_Air_Temperature_Sensor ;
+    rdfs:label "AHU-3.SAT.A" .
+
+ex:SAT3b a brick:Supply_Air_Temperature_Sensor ;
+    rdfs:label "AHU-3.SAT.B" .
