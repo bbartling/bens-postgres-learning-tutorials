@@ -1,6 +1,6 @@
 # Day 8 — Sort, distinct values, and blank cells
 
-**Module 2 of 12 · Basic SQL**  
+**Module 2 of 16 · Basic SQL**  
 **Time:** about 45 minutes
 
 [Course home](../README.md) · [← Day 7](../day007/README.md) · [Day 9 →](../day009/README.md)

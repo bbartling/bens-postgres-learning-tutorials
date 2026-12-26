@@ -1,6 +1,6 @@
 # Day 29 — Functions, formulas you can call
 
-**Module 6 of 12 · Database programming**  
+**Module 6 of 16 · Database programming**  
 **Time:** about 45 minutes
 
 [Course home](../README.md) · [← Day 28](../day028/README.md) · [Day 30 →](../day030/README.md)
@@ -11,7 +11,7 @@ A function is a formula with a name and arguments. `hvac.f_to_c(55)` is easier t
 
 `LANGUAGE sql` functions are a single query. `IMMUTABLE` tells PostgreSQL the answer depends only on the arguments. That is true for unit conversion. It is not true for a function that reads "now" or looks up a row. Do not mark those immutable.
 
-`hvac.f_out_of_range` returns true when the absolute error is larger than a band, and false when either input is blank. A blank sample is not "out of range." It is missing. The function encodes that decision once.
+`hvac.f_out_of_range` returns true when the absolute error is larger than a band, false when it is not, and **blank when either input is blank**. A blank sample is not "out of range", and it is not "in range" either. Nobody knows. A function that answers `false` there turns a dead sensor into a healthy one. Day 62 is about this mistake.
 
 Both functions use `CREATE OR REPLACE`, so re-running the lesson updates them in place.
 
@@ -43,9 +43,7 @@ RETURNS BOOLEAN
 LANGUAGE sql
 IMMUTABLE
 AS $$
-    SELECT actual IS NOT NULL
-       AND setpoint IS NOT NULL
-       AND abs(actual - setpoint) > band;
+    SELECT abs(actual - setpoint) > band;    -- a blank input gives a blank answer
 $$;
 
 SELECT '1. Call the functions' AS section;
@@ -68,7 +66,7 @@ section
 
  fifty_five_f_in_c | hot_deck | normal_deck | blank_sample 
 -------------------+----------+-------------+--------------
-             12.78 | t        | f           | f
+             12.78 | t        | f           | 
 (1 row)
 ```
 

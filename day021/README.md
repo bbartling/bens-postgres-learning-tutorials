@@ -1,6 +1,6 @@
 # Day 21 — Timestamps, days, and hours
 
-**Module 5 of 12 · Time-series analytics**  
+**Module 5 of 16 · Time-series analytics**  
 **Time:** about 45 minutes
 
 [Course home](../README.md) · [← Day 20](../day020/README.md) · [Day 22 →](../day022/README.md)

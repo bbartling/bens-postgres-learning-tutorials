@@ -1,6 +1,6 @@
 # Day 5 — A query you can read next month
 
-**Module 1 of 12 · Windows and pgAdmin**  
+**Module 1 of 16 · Windows and pgAdmin**  
 **Time:** about 40 minutes
 
 [Course home](../README.md) · [← Day 4](../day004/README.md) · [Day 6 →](../day006/README.md)

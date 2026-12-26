@@ -1,6 +1,6 @@
 # Day 49 — Missing sensors and multiple matches
 
-**Module 10 of 12 · Graph-to-table engineering**  
+**Module 10 of 16 · Graph-to-table engineering**  
 **Time:** about 50 minutes
 
 [Course home](../README.md) · [← Day 48](../day048/README.md) · [Day 50 →](../day050/README.md)

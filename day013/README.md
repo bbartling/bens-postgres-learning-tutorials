@@ -1,6 +1,6 @@
 # Day 13 — Normalization, one fact in one place
 
-**Module 3 of 12 · Relational databases**  
+**Module 3 of 16 · Relational databases**  
 **Time:** about 50 minutes
 
 [Course home](../README.md) · [← Day 12](../day012/README.md) · [Day 14 →](../day014/README.md)

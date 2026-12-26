@@ -1,6 +1,6 @@
 # Day 50 — Refresh the extract and join it to telemetry
 
-**Module 10 of 12 · Graph-to-table engineering**  
+**Module 10 of 16 · Graph-to-table engineering**  
 **Time:** about 55 minutes
 
 [Course home](../README.md) · [← Day 49](../day049/README.md) · [Day 51 →](../day051/README.md)

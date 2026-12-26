@@ -1,0 +1,43 @@
+name: Course
+
+# Runs every lesson on a real PostgreSQL with TimescaleDB and compares the output with the pages.
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  lessons:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    services:
+      postgres:
+        image: timescale/timescaledb:2.32.3-pg16
+        env:
+          POSTGRES_PASSWORD: postgres
+          POSTGRES_DB: hvac_learning
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U postgres -d hvac_learning" --health-interval 5s --health-timeout 5s --health-retries 20
+    env:
+      PGHOST: localhost
+      PGUSER: postgres
+      PGPASSWORD: postgres
+      PGDATABASE: hvac_learning
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - run: python -m pip install --quiet -r python/requirements.txt
+      - name: Links and page format
+        run: python tools/check_links.py
+      - name: Load the campus
+        run: python python/load_postgres.py
+      - name: Run all lessons and compare with the pages
+        run: python tools/run_course.py --check

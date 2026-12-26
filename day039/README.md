@@ -1,6 +1,6 @@
 # Day 39 — JSON for point metadata
 
-**Module 8 of 12 · Python integration**  
+**Module 8 of 16 · Python integration**  
 **Time:** about 45 minutes
 
 [Course home](../README.md) · [← Day 38](../day038/README.md) · [Day 40 →](../day040/README.md)

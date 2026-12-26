@@ -1,6 +1,6 @@
 # Day 15 — From building to equipment to points
 
-**Module 3 of 12 · Relational databases**  
+**Module 3 of 16 · Relational databases**  
 **Time:** about 50 minutes
 
 [Course home](../README.md) · [← Day 14](../day014/README.md) · [Day 16 →](../day016/README.md)

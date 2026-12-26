@@ -1,6 +1,6 @@
 # Day 51 — What TimescaleDB adds
 
-**Module 11 of 12 · Advanced time-series databases**  
+**Module 11 of 16 · Advanced time-series databases**  
 **Time:** about 40 minutes
 
 [Course home](../README.md) · [← Day 50](../day050/README.md) · [Day 52 →](../day052/README.md)

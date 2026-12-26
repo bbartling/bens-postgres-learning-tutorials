@@ -1,6 +1,6 @@
 # Day 4 — Tables are tabs
 
-**Module 1 of 12 · Windows and pgAdmin**  
+**Module 1 of 16 · Windows and pgAdmin**  
 **Time:** about 45 minutes
 
 [Course home](../README.md) · [← Day 3](../day003/README.md) · [Day 5 →](../day005/README.md)

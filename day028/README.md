@@ -1,6 +1,6 @@
 # Day 28 — Common table expressions
 
-**Module 6 of 12 · Database programming**  
+**Module 6 of 16 · Database programming**  
 **Time:** about 45 minutes
 
 [Course home](../README.md) · [← Day 27](../day027/README.md) · [Day 29 →](../day029/README.md)

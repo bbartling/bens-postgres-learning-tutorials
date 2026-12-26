@@ -1,6 +1,6 @@
 # Day 36 — Python connects with psycopg
 
-**Module 8 of 12 · Python integration**  
+**Module 8 of 16 · Python integration**  
 **Time:** about 45 minutes
 
 [Course home](../README.md) · [← Day 35](../day035/README.md) · [Day 37 →](../day037/README.md)

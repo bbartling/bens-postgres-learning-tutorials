@@ -1,8 +1,32 @@
-# Learning PostgreSQL in the modern era of smart buildings, IoT, and semantic data modeling
+# Learning PostgreSQL for smart buildings and fault detection
 
-A 60-day hands-on course by Ben Bartling, Bens Software Solutions LLC. Ben has worked as an HVAC field and controls technician since 2008, and he created the open-source fault-detection project [Open-FDD](https://github.com/bbartling/open-fdd).
+**New here? Read [Start here](START_HERE.md) first: tables, fault detection, RDF and SHACL in ten minutes.**
 
-Each day is a folder, `day001` through `day060`, with a short explanation, pgAdmin steps, a script you can run, the output from a real run against this repository's sample campus, and one exercise. Plan on 30 to 60 minutes. Track yourself in [PROGRESS.md](PROGRESS.md).
+An 84-day hands-on course by Ben Bartling, Bens Software Solutions LLC. Ben has worked as an HVAC field and controls technician since 2008, and he created the open-source fault-detection project [Open-FDD](https://github.com/bbartling/open-fdd).
+
+Each day is a folder, `day001` through `day084`, with a short explanation, a script you can run, the output from a real run against this repository's sample campus, and one exercise. Plan on 30 to 60 minutes. Track yourself in [PROGRESS.md](PROGRESS.md).
+
+## What you can do at the end
+
+* Read and write a fault rule in SQL, and check it against pandas.
+* Explain what a table, a role, RDF and a SHACL shape are, and how they fit together.
+* Install Open-FDD's own tables, run its shipped rules, and read the results.
+* Look after the database: logins, locks, disk, slow queries, backups that really restore, upgrades.
+
+## Fast track for HVAC people who know pandas
+
+You do not need all 84 days. These 34 lessons, about 26 hours, take you from "I know the HVAC side" to running an Open-FDD database.
+
+| Step | Lessons | You learn |
+|---|---|---|
+| 1. Tables | [Start here](START_HERE.md), then [4](day004/README.md), [11](day011/README.md), [12](day012/README.md), [14](day014/README.md), [15](day015/README.md) | tables, keys, joins |
+| 2. Your pandas, in SQL | [61](day061/README.md), [62](day062/README.md), [63](day063/README.md), [64](day064/README.md), [65](day065/README.md) | pivot, unknown values, carry, streaks, one whole rule |
+| 3. Inside Open-FDD | [66](day066/README.md), [67](day067/README.md), [68](day068/README.md), [69](day069/README.md) | the real tables, units, a real rule, its results |
+| 4. RDF and SHACL | [41](day041/README.md), [44](day044/README.md), [45](day045/README.md), then [70](day070/README.md), [71](day071/README.md), [72](day072/README.md), [73](day073/README.md), [74](day074/README.md) | from a sentence to a table to a verdict |
+| 5. Speed | [31](day031/README.md), [32](day032/README.md) | indexes and query plans |
+| 6. Administrator | [75](day075/README.md) to [84](day084/README.md) | rights, locks, disk, VACUUM, backups, settings, safety |
+
+Keep two pages open while you work: the [pandas to SQL phrasebook](day061/README.md) and the [runbook](runbook/README.md).
 
 ## Standing on the shoulders of
 
@@ -14,7 +38,7 @@ This course can teach a path from a semantic model to a SQL report because other
 
 **ASHRAE 223P** is the standards effort for semantic models of building systems. The public documentation is at [docs.open223.info](https://docs.open223.info/). The sketch in this repository uses the namespace `http://data.ashrae.org/standard223#`. It is a teaching drawing. It is not a validated 223P model, and ASHRAE has not reviewed this course.
 
-The last five days are a miniature, database-native version of the idea behind [Open-FDD](https://github.com/bbartling/open-fdd): fault rules as SQL views over telemetry, joined to a mapping so the rule names a role ("supply air temperature") instead of a vendor trend name. Open-FDD is the full library, with many more rules, unit handling, and a way to run it on a real export. This course is a way to learn the PostgreSQL underneath that kind of tool. Finishing day 60 does not make this repository an Open-FDD release.
+Days 56 to 60 are a miniature, database-native version of the idea behind [Open-FDD](https://github.com/bbartling/open-fdd): fault rules as SQL views over telemetry, joined to a mapping so the rule names a role ("supply air temperature") instead of a vendor trend name. Open-FDD is the full library, with many more rules, unit handling, and a way to run it on a real export. This course is a way to learn the PostgreSQL underneath that kind of tool. From day 66 on, the miniature is over: the course installs the tables of the published `open-fdd` package and runs its shipped rules. This repository is still a course, not an Open-FDD release.
 
 The people and projects named here have not endorsed this course. The section is a thank-you.
 
@@ -33,9 +57,11 @@ The lessons use pgAdmin 4 on Windows first. The same SQL runs in `psql`. A Docke
 
 The teaching login, unless you change it, is host `localhost`, port `5432`, database `hvac_learning`, user `postgres`, password `postgres`. Override it with `PGHOST`, `PGPORT`, `PGDATABASE`, `PGUSER`, and `PGPASSWORD`. That password is for a laptop. Do not use it on a shared server.
 
+Days 66 through 74 install Open-FDD's tables next to the campus: run `python python/setup_openfdd.py` once.
+
 Days 51 through 55 need the TimescaleDB extension. The capstone does not. If the extension is missing, those five days stop with a message and the rest of the course still runs.
 
-## The sixty days
+## All 84 days
 
 | Days | Module | Start here |
 |---|---|---|
@@ -51,6 +77,10 @@ Days 51 through 55 need the TimescaleDB extension. The capstone does not. If the
 | 46–50 | From a graph to a table: a mapping you can join, then Shifty | [Day 46](day046/README.md) |
 | 51–55 | TimescaleDB: hypertables, continuous aggregates, compression, retention | [Day 51](day051/README.md) |
 | 56–60 | A small fault report for the sample campus | [Day 56](day056/README.md) |
+| 61–65 | Pandas to SQL for fault detection: phrasebook, unknown values, carry, streaks, one whole rule | [Day 61](day061/README.md) |
+| 66–69 | Inside Open-FDD's database: its tables, units and time, a real rule, its results | [Day 66](day066/README.md) |
+| 70–74 | From RDF and SHACL to tables: what they are, shapes as table definitions, the binding tables, a verdict | [Day 70](day070/README.md) |
+| 75–84 | Looking after the database: rights, locks, disk, VACUUM, slow queries, backups, settings, changes, safety, the weekly check | [Day 75](day075/README.md) |
 
 ## What you are building toward
 
@@ -73,9 +103,11 @@ Regenerate the CSVs and the Turtle file with `python/generate_campus.py`. Load P
 
 ## What was run
 
-The expected-result grids were captured on PostgreSQL 16.16 with TimescaleDB 2.32.3, and on Python with the pins in `python/requirements.txt`, including `pyshifty` 0.7.0. Shifty's result database is experimental and SQLite-based. Days 47 through 50 follow the behavior of that installed version. A `version()` string or an `EXPLAIN` cost can differ on another build. Row values for this campus should match.
+The expected-result grids of days 1 to 60 were captured on PostgreSQL 16.16 with TimescaleDB 2.32.3, and on Python with the pins in `python/requirements.txt`, including `pyshifty` 0.7.0. Shifty's result database is experimental and SQLite-based. Days 47 through 50 follow the behavior of that installed version. A `version()` string or an `EXPLAIN` cost can differ on another build. Row values for this campus should match.
 
-The Docker Compose file was not started for those runs. It is there so a Windows machine with Docker Desktop can reach the same PostgreSQL and Timescale versions.
+Days 61 to 84 were captured in the Docker image of [windows-setup](windows-setup/README.md) (PostgreSQL 16, TimescaleDB 2.32.3) with `open-fdd` 4.7.1, which ships rules 5.2.1. All 84 days run on every push: `python tools/run_course.py --check` runs every script and compares the output with the pages.
+
+Open-FDD 5.2.2 is in preparation. It moves the "carry for one hour" step (Day 63) and the "unknown is not a pass" step (Day 62) into shared code before and inside every rule. The lessons say where a number will change.
 
 ## Layout
 
@@ -87,6 +119,8 @@ The Docker Compose file was not started for those runs. It is there so a Windows
 | [python](python/README.md) | Generator, loader, and connection helper |
 | [semantic-models](semantic-models/README.md) | Brick model, SHACL shapes, SPARQL, 223P sketch |
 | [shifty-labs](shifty-labs/README.md) | Small graphs for days 46 through 50 |
+| [START_HERE.md](START_HERE.md) | Five ideas: the whole map on one page |
+| [runbook](runbook/README.md) | Weekly check, monthly check, and what to do when something breaks |
 | [capstone](capstone/README.md) | The fault-report script from day 60 |
 | [PROGRESS.md](PROGRESS.md) | A checkbox for each day |
 

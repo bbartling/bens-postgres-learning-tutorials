@@ -4,7 +4,7 @@ Do this once before Day 1. The rest of the course assumes a local database named
 
 The password in the Docker file is `postgres` because this is a laptop exercise. Pick your own password on a Windows install, and use that password when the lesson scripts ask. Do not reuse it anywhere else.
 
-Days 1 through 50 need PostgreSQL and pgAdmin. Days 36 through 50 also need Python. Days 51 through 55 need the TimescaleDB extension. Days 56 through 60 are ordinary SQL again. If you skip Timescale, read days 51 through 55 as a tour and continue with the capstone.
+Days 1 through 50 need PostgreSQL and pgAdmin. Days 36 through 50 also need Python. Days 51 through 55 need the TimescaleDB extension. Days 56 through 60 are ordinary SQL again. Days 61 through 84 use both SQL and Python, and Day 80 needs `pg_dump` and `pg_restore` from the Command Line Tools. If you skip Timescale, read days 51 through 55 as a tour and continue with the capstone.
 
 ## Install PostgreSQL and pgAdmin on Windows
 
@@ -113,7 +113,7 @@ Change `16` if your version folder is different. Inside `psql`, `\dt hvac.*` lis
 
 ## Optional: Docker, instead of the Windows installer
 
-If you already use Docker Desktop, you can run the database from `windows-setup/docker-compose.yml`. The image is TimescaleDB 2.32.3 on PostgreSQL 16. The lesson grids in this repository were captured on PostgreSQL 16.16 with the TimescaleDB 2.32.3 extension installed on the machine. This Compose file was not what captured them. The image tag matches that pair, so a Docker install is on the same versions the SQL was written for. You still use pgAdmin on Windows and point it at `localhost` port `5432`.
+If you already use Docker Desktop, you can run the database from `windows-setup/docker-compose.yml`. The image is TimescaleDB 2.32.3 on PostgreSQL 16. The lesson grids in this repository were captured on PostgreSQL 16.16 with the TimescaleDB 2.32.3 extension installed on the machine. Days 61 to 84 were captured with this image, and the automatic test on GitHub runs all lessons on it. You still use pgAdmin on Windows and point it at `localhost` port `5432`.
 
 ```bat
 cd windows-setup

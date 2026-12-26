@@ -1,6 +1,6 @@
 # Day 10 — Delete rows on purpose
 
-**Module 2 of 12 · Basic SQL**  
+**Module 2 of 16 · Basic SQL**  
 **Time:** about 40 minutes
 
 [Course home](../README.md) · [← Day 9](../day009/README.md) · [Day 11 →](../day011/README.md)

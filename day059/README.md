@@ -1,6 +1,6 @@
 # Day 59 — A stuck damper and a flat sensor
 
-**Module 12 of 12 · Final HVAC project**  
+**Module 12 of 16 · Final HVAC project**  
 **Time:** about 50 minutes
 
 [Course home](../README.md) · [← Day 58](../day058/README.md) · [Day 60 →](../day060/README.md)

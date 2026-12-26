@@ -1,6 +1,6 @@
 # Day 52 — A hypertable of supply-air temperature
 
-**Module 11 of 12 · Advanced time-series databases**  
+**Module 11 of 16 · Advanced time-series databases**  
 **Time:** about 45 minutes
 
 [Course home](../README.md) · [← Day 51](../day051/README.md) · [Day 53 →](../day053/README.md)

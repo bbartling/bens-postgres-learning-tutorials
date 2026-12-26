@@ -1,6 +1,6 @@
 # Day 53 — Continuous aggregates
 
-**Module 11 of 12 · Advanced time-series databases**  
+**Module 11 of 16 · Advanced time-series databases**  
 **Time:** about 50 minutes
 
 [Course home](../README.md) · [← Day 52](../day052/README.md) · [Day 54 →](../day054/README.md)

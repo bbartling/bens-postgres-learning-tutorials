@@ -1,0 +1,11 @@
+# AHU-4: a new air handler whose setpoint was never added to the model. Days 73 and 74 use it. It is not in building.ttl.
+
+@prefix brick: <https://brickschema.org/schema/Brick#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix unit: <http://qudt.org/vocab/unit/> .
+@prefix ex: <https://example.org/training-campus#> .
+
+ex:AHU_4 a brick:AHU ; rdfs:label "AHU-4" ;
+    brick:hasPoint ex:AHU_4_SAT, ex:AHU_4_FAN .
+ex:AHU_4_SAT a brick:Supply_Air_Temperature_Sensor ; rdfs:label "AHU-4.SAT" ; brick:hasUnit unit:DEG_F .
+ex:AHU_4_FAN a brick:Fan_On_Off_Status ; rdfs:label "AHU-4.FAN" .

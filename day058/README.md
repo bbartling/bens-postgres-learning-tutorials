@@ -1,6 +1,6 @@
 # Day 58 — Simultaneous heating and cooling
 
-**Module 12 of 12 · Final HVAC project**  
+**Module 12 of 16 · Final HVAC project**  
 **Time:** about 45 minutes
 
 [Course home](../README.md) · [← Day 57](../day057/README.md) · [Day 59 →](../day059/README.md)

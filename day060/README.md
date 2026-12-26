@@ -1,9 +1,9 @@
 # Day 60 — A one-page fault report
 
-**Module 12 of 12 · Final HVAC project**  
+**Module 12 of 16 · Final HVAC project**  
 **Time:** about 55 minutes
 
-[Course home](../README.md) · [← Day 59](../day059/README.md) · [Capstone](../capstone/README.md)
+[Course home](../README.md) · [← Day 59](../day059/README.md) · [Capstone](../capstone/README.md) · [Day 61 →](../day061/README.md)
 
 ## Plain English
 
@@ -322,4 +322,4 @@ fault_id    | rule_family | point_id  |                                      des
 
 </details>
 
-[Course home](../README.md) · [← Day 59](../day059/README.md) · [Capstone](../capstone/README.md)
+[Course home](../README.md) · [← Day 59](../day059/README.md) · [Capstone](../capstone/README.md) · [Day 61 →](../day061/README.md)

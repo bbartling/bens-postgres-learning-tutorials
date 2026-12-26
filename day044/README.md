@@ -1,6 +1,6 @@
 # Day 44 — Ask the model with SPARQL
 
-**Module 9 of 12 · Semantic building models**  
+**Module 9 of 16 · Semantic building models**  
 **Time:** about 45 minutes
 
 [Course home](../README.md) · [← Day 43](../day043/README.md) · [Day 45 →](../day045/README.md)

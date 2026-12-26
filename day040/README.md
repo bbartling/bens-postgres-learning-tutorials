@@ -1,6 +1,6 @@
 # Day 40 — Load an API-shaped payload
 
-**Module 8 of 12 · Python integration**  
+**Module 8 of 16 · Python integration**  
 **Time:** about 50 minutes
 
 [Course home](../README.md) · [← Day 39](../day039/README.md) · [Day 41 →](../day041/README.md)

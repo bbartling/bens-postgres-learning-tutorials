@@ -13,9 +13,7 @@ RETURNS BOOLEAN
 LANGUAGE sql
 IMMUTABLE
 AS $$
-    SELECT actual IS NOT NULL
-       AND setpoint IS NOT NULL
-       AND abs(actual - setpoint) > band;
+    SELECT abs(actual - setpoint) > band;    -- a blank input gives a blank answer
 $$;
 
 SELECT '1. Call the functions' AS section;

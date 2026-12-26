@@ -1,6 +1,6 @@
 # Day 19 — Percentiles and a histogram
 
-**Module 4 of 12 · Engineering statistics**  
+**Module 4 of 16 · Engineering statistics**  
 **Time:** about 45 minutes
 
 [Course home](../README.md) · [← Day 18](../day018/README.md) · [Day 20 →](../day020/README.md)

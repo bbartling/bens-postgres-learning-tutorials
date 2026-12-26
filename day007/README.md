@@ -1,6 +1,6 @@
 # Day 7 — Filter rows the way AutoFilter does
 
-**Module 2 of 12 · Basic SQL**  
+**Module 2 of 16 · Basic SQL**  
 **Time:** about 45 minutes
 
 [Course home](../README.md) · [← Day 6](../day006/README.md) · [Day 8 →](../day008/README.md)

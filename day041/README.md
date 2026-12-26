@@ -1,6 +1,6 @@
 # Day 41 — Sentences about equipment
 
-**Module 9 of 12 · Semantic building models**  
+**Module 9 of 16 · Semantic building models**  
 **Time:** about 45 minutes
 
 [Course home](../README.md) · [← Day 40](../day040/README.md) · [Day 42 →](../day042/README.md)

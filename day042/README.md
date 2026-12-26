@@ -1,6 +1,6 @@
 # Day 42 — Brick classes for this campus
 
-**Module 9 of 12 · Semantic building models**  
+**Module 9 of 16 · Semantic building models**  
 **Time:** about 50 minutes
 
 [Course home](../README.md) · [← Day 41](../day041/README.md) · [Day 43 →](../day043/README.md)

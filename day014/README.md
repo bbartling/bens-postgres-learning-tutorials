@@ -1,6 +1,6 @@
 # Day 14 — Joins are XLOOKUP
 
-**Module 3 of 12 · Relational databases**  
+**Module 3 of 16 · Relational databases**  
 **Time:** about 50 minutes
 
 [Course home](../README.md) · [← Day 13](../day013/README.md) · [Day 15 →](../day015/README.md)

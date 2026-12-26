@@ -1,6 +1,6 @@
 # Day 17 — Median and the most common value
 
-**Module 4 of 12 · Engineering statistics**  
+**Module 4 of 16 · Engineering statistics**  
 **Time:** about 45 minutes
 
 [Course home](../README.md) · [← Day 16](../day016/README.md) · [Day 18 →](../day018/README.md)

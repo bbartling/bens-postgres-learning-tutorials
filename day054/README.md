@@ -1,6 +1,6 @@
 # Day 54 — Compression
 
-**Module 11 of 12 · Advanced time-series databases**  
+**Module 11 of 16 · Advanced time-series databases**  
 **Time:** about 45 minutes
 
 [Course home](../README.md) · [← Day 53](../day053/README.md) · [Day 55 →](../day055/README.md)
@@ -10,6 +10,8 @@
 Compression stores a chunk in a tighter form. You still `SELECT` it. Timescale decompresses the rows you asked for. The settings that matter are `compress_segmentby` (the column you usually filter, here the equipment id) and `compress_orderby` (the time column).
 
 A tiny table can get larger when you compress it. The chunk machinery has overhead, and a few dozen rows do not pay it back. This lesson uses a made-up series for that reason: 40,001 minutes of one air handler, alternating 55 F and 68 F, in its own hypertable `ts.flat_temp`. It is not campus history. It is a ruler.
+
+Newer TimescaleDB releases call this the *columnstore*, and their documentation uses that word. The older names used here still work.
 
 `compress_chunk` returns chunk names, and those names change when the hypertable is recreated. The script counts the calls instead of printing the names. `hypertable_compression_stats` then shows the size before and after. Query the first two minutes afterward. Compression did not change 55 into something else, and it did not delete the row.
 

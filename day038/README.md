@@ -1,6 +1,6 @@
 # Day 38 — CSV in and out
 
-**Module 8 of 12 · Python integration**  
+**Module 8 of 16 · Python integration**  
 **Time:** about 40 minutes
 
 [Course home](../README.md) · [← Day 37](../day037/README.md) · [Day 39 →](../day039/README.md)

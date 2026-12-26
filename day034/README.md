@@ -1,6 +1,6 @@
 # Day 34 — Partition by month
 
-**Module 7 of 12 · Performance engineering**  
+**Module 7 of 16 · Performance engineering**  
 **Time:** about 50 minutes
 
 [Course home](../README.md) · [← Day 33](../day033/README.md) · [Day 35 →](../day035/README.md)

@@ -1,6 +1,6 @@
 # Day 2 — Servers and databases
 
-**Module 1 of 12 · Windows and pgAdmin**  
+**Module 1 of 16 · Windows and pgAdmin**  
 **Time:** about 40 minutes
 
 [Course home](../README.md) · [← Day 1](../day001/README.md) · [Day 3 →](../day003/README.md)

@@ -1,6 +1,6 @@
 # Day 35 — Compare two plans
 
-**Module 7 of 12 · Performance engineering**  
+**Module 7 of 16 · Performance engineering**  
 **Time:** about 45 minutes
 
 [Course home](../README.md) · [← Day 34](../day034/README.md) · [Day 36 →](../day036/README.md)

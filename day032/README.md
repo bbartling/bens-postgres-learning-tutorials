@@ -1,6 +1,6 @@
 # Day 32 — Read a query plan
 
-**Module 7 of 12 · Performance engineering**  
+**Module 7 of 16 · Performance engineering**  
 **Time:** about 45 minutes
 
 [Course home](../README.md) · [← Day 31](../day031/README.md) · [Day 33 →](../day033/README.md)

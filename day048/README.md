@@ -1,6 +1,6 @@
 # Day 48 — SPARQL results as SQLite tables
 
-**Module 10 of 12 · Graph-to-table engineering**  
+**Module 10 of 16 · Graph-to-table engineering**  
 **Time:** about 50 minutes
 
 [Course home](../README.md) · [← Day 47](../day047/README.md) · [Day 49 →](../day049/README.md)

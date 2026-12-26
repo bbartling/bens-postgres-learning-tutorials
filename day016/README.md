@@ -1,6 +1,6 @@
 # Day 16 — Mean, minimum, and maximum
 
-**Module 4 of 12 · Engineering statistics**  
+**Module 4 of 16 · Engineering statistics**  
 **Time:** about 40 minutes
 
 [Course home](../README.md) · [← Day 15](../day015/README.md) · [Day 17 →](../day017/README.md)

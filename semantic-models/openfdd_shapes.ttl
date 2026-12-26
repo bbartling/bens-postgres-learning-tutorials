@@ -1,0 +1,34 @@
+# What two Open-FDD rules need from an air handler, written as SHACL over this course's Brick model.
+# sh:name is the role, which is also the column name in the rule's input table.
+# Open-FDD ships its own shapes for all 92 rules. These two are cut down to be read in one sitting.
+
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix brick: <https://brickschema.org/schema/Brick#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix ex: <https://example.org/training-campus#> .
+
+ex:RuleAhuSatdev a sh:NodeShape ;
+    rdfs:label "AHU-SATDEV" ;
+    sh:targetClass brick:AHU ;
+    sh:property [ sh:name "discharge_air_temperature" ; sh:path brick:hasPoint ;
+        sh:qualifiedValueShape [ sh:class brick:Supply_Air_Temperature_Sensor ] ;
+        sh:qualifiedMinCount 1 ; sh:qualifiedMaxCount 1 ] ;
+    sh:property [ sh:name "discharge_air_temperature_setpoint" ; sh:path brick:hasPoint ;
+        sh:qualifiedValueShape [ sh:class brick:Supply_Air_Temperature_Setpoint ] ;
+        sh:qualifiedMinCount 1 ; sh:qualifiedMaxCount 1 ] ;
+    sh:property [ sh:name "supply_fan_operating_status" ; sh:path brick:hasPoint ;
+        sh:qualifiedValueShape [ sh:class brick:Fan_On_Off_Status ] ;
+        sh:qualifiedMinCount 0 ; sh:qualifiedMaxCount 1 ] .
+
+ex:RuleAhuSimul a sh:NodeShape ;
+    rdfs:label "AHU-SIMUL" ;
+    sh:targetClass brick:AHU ;
+    sh:property [ sh:name "heating_valve_position_command" ; sh:path brick:hasPoint ;
+        sh:qualifiedValueShape [ sh:class brick:Heating_Command ] ;
+        sh:qualifiedMinCount 1 ; sh:qualifiedMaxCount 1 ] ;
+    sh:property [ sh:name "cooling_valve_position_command" ; sh:path brick:hasPoint ;
+        sh:qualifiedValueShape [ sh:class brick:Cooling_Command ] ;
+        sh:qualifiedMinCount 1 ; sh:qualifiedMaxCount 1 ] ;
+    sh:property [ sh:name "supply_fan_operating_status" ; sh:path brick:hasPoint ;
+        sh:qualifiedValueShape [ sh:class brick:Fan_On_Off_Status ] ;
+        sh:qualifiedMinCount 0 ; sh:qualifiedMaxCount 1 ] .

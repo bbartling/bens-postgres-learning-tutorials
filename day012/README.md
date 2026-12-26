@@ -1,6 +1,6 @@
 # Day 12 — Foreign keys, a dropdown of valid IDs
 
-**Module 3 of 12 · Relational databases**  
+**Module 3 of 16 · Relational databases**  
 **Time:** about 45 minutes
 
 [Course home](../README.md) · [← Day 11](../day011/README.md) · [Day 13 →](../day013/README.md)

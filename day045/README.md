@@ -1,6 +1,6 @@
 # Day 45 — Check the model with SHACL
 
-**Module 9 of 12 · Semantic building models**  
+**Module 9 of 16 · Semantic building models**  
 **Time:** about 50 minutes
 
 [Course home](../README.md) · [← Day 44](../day044/README.md) · [Day 46 →](../day046/README.md)

@@ -1,6 +1,6 @@
 # Day 1 — Prove the server is running
 
-**Module 1 of 12 · Windows and pgAdmin**  
+**Module 1 of 16 · Windows and pgAdmin**  
 **Time:** about 35 minutes
 
 [Course home](../README.md) · [Day 2 →](../day002/README.md)

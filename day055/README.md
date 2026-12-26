@@ -1,6 +1,6 @@
 # Day 55 — Retention
 
-**Module 11 of 12 · Advanced time-series databases**  
+**Module 11 of 16 · Advanced time-series databases**  
 **Time:** about 45 minutes
 
 [Course home](../README.md) · [← Day 54](../day054/README.md) · [Day 56 →](../day056/README.md)

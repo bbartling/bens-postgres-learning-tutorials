@@ -1,6 +1,6 @@
 # Day 11 — Primary keys, the ID column you can trust
 
-**Module 3 of 12 · Relational databases**  
+**Module 3 of 16 · Relational databases**  
 **Time:** about 45 minutes
 
 [Course home](../README.md) · [← Day 10](../day010/README.md) · [Day 12 →](../day012/README.md)

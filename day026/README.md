@@ -1,6 +1,6 @@
 # Day 26 — Views, a query with a name
 
-**Module 6 of 12 · Database programming**  
+**Module 6 of 16 · Database programming**  
 **Time:** about 40 minutes
 
 [Course home](../README.md) · [← Day 25](../day025/README.md) · [Day 27 →](../day027/README.md)

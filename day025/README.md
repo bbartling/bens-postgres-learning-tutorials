@@ -1,6 +1,6 @@
 # Day 25 — Resample and carry the last good value
 
-**Module 5 of 12 · Time-series analytics**  
+**Module 5 of 16 · Time-series analytics**  
 **Time:** about 50 minutes
 
 [Course home](../README.md) · [← Day 24](../day024/README.md) · [Day 26 →](../day026/README.md)
@@ -11,7 +11,7 @@ Two different jobs get called "fix the data."
 
 Resampling changes the interval. An hourly average of 15-minute samples is a resample. You already did that with `date_trunc`. The average only uses samples that exist. An hour that is half missing still produces a number, and that number is quieter than it should be. Always keep the sample count beside the average.
 
-Carrying forward fills a gap with the last real value. Controls people call a cousin of this "last observation carried forward." It is a model, not a measurement. Use it when a chart must be continuous, and label it. Do not write it back over the historian and then forget.
+Carrying forward fills a gap with the last real value. Controls people call a cousin of this "last observation carried forward." It is a model, not a measurement. Use it when a chart must be continuous, and label it. Do not write it back over the historian and then forget. In a fault rule it also needs a limit, or a sensor that died keeps its last value forever. Day 63 adds that limit.
 
 The trick in SQL is a running count of present values. Every missing row shares a group number with the last present row. `first_value` inside that group is the carried value. The query below does this for the 11 January gap and shows the handoff at 08:45, which is the last real sample before the hole.
 

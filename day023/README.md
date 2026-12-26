@@ -1,6 +1,6 @@
 # Day 23 — The previous sample and the next one
 
-**Module 5 of 12 · Time-series analytics**  
+**Module 5 of 16 · Time-series analytics**  
 **Time:** about 40 minutes
 
 [Course home](../README.md) · [← Day 22](../day022/README.md) · [Day 24 →](../day024/README.md)

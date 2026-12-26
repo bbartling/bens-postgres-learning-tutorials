@@ -1,6 +1,6 @@
 # Day 31 — Indexes, a table of contents
 
-**Module 7 of 12 · Performance engineering**  
+**Module 7 of 16 · Performance engineering**  
 **Time:** about 50 minutes
 
 [Course home](../README.md) · [← Day 30](../day030/README.md) · [Day 32 →](../day032/README.md)

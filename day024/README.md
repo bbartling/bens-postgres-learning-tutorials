@@ -1,6 +1,6 @@
 # Day 24 — Missing samples
 
-**Module 5 of 12 · Time-series analytics**  
+**Module 5 of 16 · Time-series analytics**  
 **Time:** about 50 minutes
 
 [Course home](../README.md) · [← Day 23](../day023/README.md) · [Day 25 →](../day025/README.md)

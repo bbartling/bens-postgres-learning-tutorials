@@ -1,6 +1,6 @@
 # Day 57 — Supply air temperature out of range
 
-**Module 12 of 12 · Final HVAC project**  
+**Module 12 of 16 · Final HVAC project**  
 **Time:** about 50 minutes
 
 [Course home](../README.md) · [← Day 56](../day056/README.md) · [Day 58 →](../day058/README.md)

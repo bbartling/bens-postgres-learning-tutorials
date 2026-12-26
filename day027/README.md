@@ -1,6 +1,6 @@
 # Day 27 — Materialized views, a saved result you refresh
 
-**Module 6 of 12 · Database programming**  
+**Module 6 of 16 · Database programming**  
 **Time:** about 45 minutes
 
 [Course home](../README.md) · [← Day 26](../day026/README.md) · [Day 28 →](../day028/README.md)

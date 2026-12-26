@@ -1,6 +1,6 @@
 # Day 18 — Standard deviation, a steadiness score
 
-**Module 4 of 12 · Engineering statistics**  
+**Module 4 of 16 · Engineering statistics**  
 **Time:** about 40 minutes
 
 [Course home](../README.md) · [← Day 17](../day017/README.md) · [Day 19 →](../day019/README.md)

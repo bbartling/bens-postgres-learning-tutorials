@@ -6,3 +6,5 @@ SQLAlchemy==2.1.10
 rdflib==7.6.0
 pyshacl==0.40.2
 pyshifty==0.7.0
+# Days 66-74 install Open-FDD's own tables and run its shipped rules (rules 5.2.1).
+open-fdd==4.7.1

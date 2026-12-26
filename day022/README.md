@@ -1,6 +1,6 @@
 # Day 22 — Rolling averages
 
-**Module 5 of 12 · Time-series analytics**  
+**Module 5 of 16 · Time-series analytics**  
 **Time:** about 45 minutes
 
 [Course home](../README.md) · [← Day 21](../day021/README.md) · [Day 23 →](../day023/README.md)

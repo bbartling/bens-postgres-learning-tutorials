@@ -1,6 +1,6 @@
 # Day 56 — A point map for fault rules
 
-**Module 12 of 12 · Final HVAC project**  
+**Module 12 of 16 · Final HVAC project**  
 **Time:** about 50 minutes
 
 [Course home](../README.md) · [← Day 55](../day055/README.md) · [Day 57 →](../day057/README.md)

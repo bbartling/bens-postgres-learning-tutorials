@@ -1,6 +1,6 @@
 # Day 20 — A straight-line fit
 
-**Module 4 of 12 · Engineering statistics**  
+**Module 4 of 16 · Engineering statistics**  
 **Time:** about 50 minutes
 
 [Course home](../README.md) · [← Day 19](../day019/README.md) · [Day 21 →](../day021/README.md)

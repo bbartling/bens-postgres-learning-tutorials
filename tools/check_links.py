@@ -61,7 +61,7 @@ def main() -> int:
         ):
             errors.append(f"{path}: contains a banned pattern")
     day_dirs = sorted(path.name for path in ROOT.glob("day[0-9][0-9][0-9]") if path.is_dir())
-    if day_dirs != [f"day{n:03d}" for n in range(1, 61)]:
+    if day_dirs != [f"day{n:03d}" for n in range(1, 85)]:
         errors.append(f"day folders are {day_dirs}")
     if errors:
         print("\n".join(errors))

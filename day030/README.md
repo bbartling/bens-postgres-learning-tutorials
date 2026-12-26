@@ -1,6 +1,6 @@
 # Day 30 — Procedures, a saved sequence of steps
 
-**Module 6 of 12 · Database programming**  
+**Module 6 of 16 · Database programming**  
 **Time:** about 45 minutes
 
 [Course home](../README.md) · [← Day 29](../day029/README.md) · [Day 31 →](../day031/README.md)

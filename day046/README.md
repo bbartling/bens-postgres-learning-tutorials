@@ -1,6 +1,6 @@
 # Day 46 — From a SPARQL result to a SQL join
 
-**Module 10 of 12 · Graph-to-table engineering**  
+**Module 10 of 16 · Graph-to-table engineering**  
 **Time:** about 55 minutes
 
 [Course home](../README.md) · [← Day 45](../day045/README.md) · [Day 47 →](../day047/README.md)
