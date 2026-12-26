@@ -21,10 +21,11 @@ What it does **not** contain: roles and passwords. Those belong to the server, n
 
 Ask two questions for every site and write down the answers. **How much may we lose?** With one dump per night, up to a day. **How long may it be down?** Restoring 100 GB takes hours, not minutes. If the answers are "minutes" and "minutes", you need continuous archiving (a base backup plus the write-ahead log, which can return to any second) or a hosted service that does it for you.
 
-Three rules from other people's bad days:
+Four rules from other people's bad days:
 
 * A backup on the same disk is not a backup.
 * TimescaleDB: restore into the **same extension version**, and call `timescaledb_pre_restore()` before and `timescaledb_post_restore()` after.
+* Use tools of the same major version as the server. `pg_dump` 17 on a version 16 server writes a setting the old server does not know, and the restore complains.
 * Compare numbers after the restore, not "no error".
 
 ## SQL
@@ -58,6 +59,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "python"))
 
 import os
+import re
 import shutil
 import subprocess
 
@@ -70,12 +72,18 @@ NUMBERS = """SELECT (SELECT count(*) FROM hvac.telemetry), (SELECT count(*) FROM
                     (SELECT max(ts) FROM hvac.telemetry), (SELECT round(sum(value), 2) FROM hvac.telemetry)"""
 
 
-def tool(name: str, *args: str) -> None:
+def tool(name: str, *args: str, may_warn: bool = False) -> None:
     if shutil.which(name) is None:
         raise SystemExit(f"{name} is not on PATH. It comes with the PostgreSQL command line tools.")
     cfg = settings()
     env = {**os.environ, "PGHOST": cfg["host"], "PGPORT": cfg["port"], "PGUSER": cfg["user"], "PGPASSWORD": cfg["password"]}
-    subprocess.run([name, *args], check=True, env=env)
+    subprocess.run([name, *args], check=not may_warn, env=env, stderr=subprocess.DEVNULL if may_warn else None)
+
+
+def tools_are_newer(server_version: int) -> bool:
+    """pg_dump 17 writes settings that a version 16 server does not know. pg_restore then complains, and goes on."""
+    said = subprocess.run(["pg_dump", "--version"], capture_output=True, text=True, check=True).stdout
+    return int(re.search(r"(\d+)", said).group(1)) > server_version // 10000
 
 
 def main() -> None:
@@ -90,7 +98,10 @@ def main() -> None:
         try:
             tool("pg_dump", "-Fc", "-n", "hvac", "-d", source, "-f", str(dump))
             print("dump written:", dump.name)
-            tool("pg_restore", "--exit-on-error", "-d", COPY, str(dump))
+            if tools_are_newer(conn.info.server_version):
+                tool("pg_restore", "-d", COPY, str(dump), may_warn=True)     # the comparison below is the judge
+            else:
+                tool("pg_restore", "--exit-on-error", "-d", COPY, str(dump))
             with psycopg.connect(**{**settings(), "dbname": COPY}) as copy:
                 after = copy.execute(NUMBERS).fetchone()
             print("readings before and after:", before[0], after[0])
