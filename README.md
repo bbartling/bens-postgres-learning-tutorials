@@ -105,9 +105,9 @@ Regenerate the CSVs and the Turtle file with `python/generate_campus.py`. Load P
 
 The expected-result grids of days 1 to 60 were captured on PostgreSQL 16.16 with TimescaleDB 2.32.3, and on Python with the pins in `python/requirements.txt`, including `pyshifty` 0.7.0. Shifty's result database is experimental and SQLite-based. Days 47 through 50 follow the behavior of that installed version. A `version()` string or an `EXPLAIN` cost can differ on another build. Row values for this campus should match.
 
-Days 61 to 84 were captured in the Docker image of [windows-setup](windows-setup/README.md) (PostgreSQL 16, TimescaleDB 2.32.3) with `open-fdd` 4.7.1, which ships rules 5.2.1. All 84 days run on every push: `python tools/run_course.py --check` runs every script and compares the output with the pages.
+Days 61 to 84 were captured in the Docker image of [windows-setup](windows-setup/README.md) (PostgreSQL 16, TimescaleDB 2.32.3) with `open-fdd` 4.7.2, which ships rules 5.2.2. All 84 days run on every push: `python tools/run_course.py --check` runs every script and compares the output with the pages.
 
-Open-FDD 5.2.2 is in preparation. It moves the "carry for one hour" step (Day 63) and the "unknown is not a pass" step (Day 62) into shared code before and inside every rule. The lessons say where a number will change.
+Open-FDD 5.2.2 has the "carry for one hour" step (Day 63) and the "unknown is not a pass" step (Day 62) in shared code, before and inside every rule. Day 68 shows what that does to the covered hours.
 
 ## Layout
 

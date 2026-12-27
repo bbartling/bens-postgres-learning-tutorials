@@ -126,7 +126,7 @@ From `lesson.py`:
 ```text
 equipment | rule           | status       | fault_hours | covered_hours
 ----------+----------------+--------------+-------------+--------------
-AHU-1     | AHU-SATDEV     | FAULT        | 16.00       | 503.75       
+AHU-1     | AHU-SATDEV     | FAULT        | 16.00       | 498.75       
 AHU-1     | AHU-SIMUL      | PASS         | 0.00        | 503.75       
 AHU-1     | AHU-OA-DMP-POS | INCONCLUSIVE |             | 0.00         
 AHU-2     | AHU-SATDEV     | PASS         | 0.00        | 503.75       
@@ -142,7 +142,7 @@ AHU-3     | AHU-OA-DMP-POS | INCONCLUSIVE |             | 0.00
 
 `AHU-OA-DMP-POS` compares a damper's command with its position feedback. The campus has no feedback point, so the rule answers INCONCLUSIVE, not PASS. On a real site that list of INCONCLUSIVE rules is your shopping list for points to map.
 
-The course is pinned to rules 5.2.1. AHU-1's covered hours look complete there, although its sensor was missing for six hours. Release 5.2.2 is the one that reports less covered time in that case, as your own rule did on Day 65.
+Look at AHU-1's covered hours for `AHU-SATDEV`: 498.75, five less than the others. Its supply air sensor was missing for six hours on 11 January. Open-FDD carries the last reading for one hour (Day 63), then stops judging. Your own rule on Day 65 did the same without the hour. `AHU-SIMUL` does not read that sensor, so it keeps all its hours. The course uses rules 5.2.2; releases up to 5.2.1 showed 503.75 here.
 
 ## Exercise
 
